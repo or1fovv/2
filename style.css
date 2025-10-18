@@ -1,0 +1,80 @@
+body {
+    background: #f4f4f4;
+    font-family: Arial, sans-serif;
+    margin: 0;
+    padding: 0;
+}
+
+#cards {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 24px;
+    justify-content: center;
+    padding: 40px 0;
+}
+
+.card {
+    background: #fff;
+    border-radius: 12px;
+    box-shadow: 0 2px 12px rgba(0,0,0,0.08);
+    width: 300px;
+    padding: 20px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    transition: transform 0.2s;
+}
+
+.card:hover {
+    transform: translateY(-8px) scale(1.03);
+    box-shadow: 0 6px 24px rgba(0,0,0,0.12);
+}
+
+.card img {
+    width: 120px;
+    height: 120px;
+    object-fit: contain;
+    margin-bottom: 16px;
+}
+
+.card h2 {
+    font-size: 18px;
+    margin: 0 0 10px 0;
+    text-align: center;
+    
+    min-height: 48px; 
+}
+
+.card p {
+    font-size: 14px;
+    color: #555;
+    text-align: center;
+   
+    margin-bottom: 16px;
+}
+
+.card span {
+    font-weight: bold;
+    color: #2d8f5a;
+    font-size: 18px;
+}
+.buy-btn {
+    background: #2d8f5a;
+    color: #fff;
+    border: none;
+    border-radius: 6px;
+    padding: 8px 16px;
+    cursor: pointer;
+    font-size: 14px;
+    transition: background 0.2s;
+}
+
+.buy-btn:hover {
+    background: #217346;
+}
+
+.h{
+    text-align: center;
+    margin-top: 20px;
+    color: #333;
+}
